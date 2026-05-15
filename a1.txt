@@ -1,0 +1,13 @@
+1. What is agile 
+
+-> Agile is a software development approach that focuses on iterative development, collaboration, and flexibility.
+->It delivers work in small increments (sprints), allowing continuous feedback and improvement
+
+-> work flow :
+Requirements / Product Backlog
+Sprint Planning
+Development (Sprint Execution)
+Testing
+Review & Feedback
+Deployment
+Repeat (Next Sprint)
